@@ -1,4 +1,4 @@
-# jp-anti-ai-look v3.5.1
+# jp-anti-ai-look v3.5.2
 
 AIが作った日本語のアプリ・Webサイト・LP・管理画面の「AIっぽさ」を見つけて、意図のあるデザインに直すためのエージェントスキルです。
 
@@ -20,7 +20,7 @@ AIっぽさの正体は「誰も決めていない初期値」です。このス
 npx skills add yuiworksdev/jp-anti-ai-look
 ```
 
-Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp-anti-ai-look/releases) から `jp-anti-ai-look-v3.5.1.skill` をダウンロードし、設定のスキル追加からアップロードしてください。
+Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp-anti-ai-look/releases) から `jp-anti-ai-look-v3.5.2.skill` をダウンロードし、設定のスキル追加からアップロードしてください。
 
 手動で入れる場合は、このリポジトリの `SKILL.md` と `references/` を、使うツールのスキル置き場に `jp-anti-ai-look/` フォルダごと置いてください。`references/` は `SKILL.md` と同じフォルダに置く必要があります。
 
@@ -32,6 +32,8 @@ Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp
 - 「この画面を点数で詳しく監査して」
 
 ## 更新履歴
+
+- v3.5.2：名前の決め方を明記。定番名と説明型の両端を避け、判定は「由来を1行で言えるか」「説明文になっていないか」「対象を変えても成立しないか」の3つ。由来は記録に持ったまま名前を一段ずらす
 
 - v3.5.1：W01に「名前が由来の説明文になっていないか」を追加。スキル手順で決めた店名6件が6件中6件とも説明型（AとB、数字・時刻そのもの）に収束した実測が根拠。由来は持ったまま名前は一段ずらす
 
