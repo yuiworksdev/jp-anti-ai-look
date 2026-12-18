@@ -1,4 +1,4 @@
-# jp-anti-ai-look v3.6
+# jp-anti-ai-look v3.7
 
 AIが作った日本語のアプリ・Webサイト・LP・管理画面の「AIっぽさ」を見つけて、意図のあるデザインに直すためのエージェントスキルです。
 
@@ -9,6 +9,8 @@ AIっぽさの正体は「誰も決めていない初期値」です。このス
 - `SKILL.md`：入口。考え方、5つの決めごと、判定、報告、直すときの約束
 - `references/patterns.md`：チェック項目51件（世界共通・管理画面・日本語・言葉の初期値・状態とレスポンシブ）と日本語のCSS例
 - `references/scoring.md`：点数での詳細評価（頼まれたときだけ使う）
+- `references/design-quality.md`：用途別の品質ゲート、視覚的完成度、脱AI後の収束チェック
+- `docs/benchmark.md`：開発者向けの比較検証手順（スキル実行時の必読資料ではない）
 
 `references/` は `SKILL.md` と同じフォルダに置いてください。
 
@@ -20,7 +22,7 @@ AIっぽさの正体は「誰も決めていない初期値」です。このス
 npx skills add yuiworksdev/jp-anti-ai-look
 ```
 
-Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp-anti-ai-look/releases) から `jp-anti-ai-look-v3.6.skill` をダウンロードし、設定のスキル追加からアップロードしてください。
+Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp-anti-ai-look/releases) から公開済みの `.skill` ファイルをダウンロードし（v3.7の配布ファイルはリリース後に利用可能）、設定のスキル追加からアップロードしてください。
 
 手動で入れる場合は、このリポジトリの `SKILL.md` と `references/` を、使うツールのスキル置き場に `jp-anti-ai-look/` フォルダごと置いてください。`references/` は `SKILL.md` と同じフォルダに置く必要があります。
 
@@ -32,6 +34,8 @@ Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp
 - 「この画面を点数で詳しく監査して」
 
 ## 更新履歴
+
+- v3.7：脱AI判定と目的達成・視覚的完成度を分離し、用途別品質ゲートを追加。方向性は必要に応じて異なる構成案から選択し、無個性なミニマル化と新たな収束を併せて確認。ネーミングは候補順ではなく意味・読みやすさ・覚えやすさで比較する。対照実測と参考比較を区別し、開発者向け検証手順を追加（新規ベンチマーク結果は未計測）。
 
 - v3.6：別エージェントでの検証結果を反映。W01のペット名を個別名から型（食べ物の名前が約半数、見た目・習性からの連想）で書く形に変更。説明型の名前は手順導入後9回中0回（参考値）だが、名詞1語の飛躍型が9回中7回と新しい初期値になり始めていることを明記。例と同じ名前は使わないこと、選定理由に判定軸の言葉をそのまま使わないことを追加
 
