@@ -1,4 +1,4 @@
-# jp-anti-ai-look v3.5.2
+# jp-anti-ai-look v3.6
 
 AIが作った日本語のアプリ・Webサイト・LP・管理画面の「AIっぽさ」を見つけて、意図のあるデザインに直すためのエージェントスキルです。
 
@@ -20,7 +20,7 @@ AIっぽさの正体は「誰も決めていない初期値」です。このス
 npx skills add yuiworksdev/jp-anti-ai-look
 ```
 
-Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp-anti-ai-look/releases) から `jp-anti-ai-look-v3.5.2.skill` をダウンロードし、設定のスキル追加からアップロードしてください。
+Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp-anti-ai-look/releases) から `jp-anti-ai-look-v3.6.skill` をダウンロードし、設定のスキル追加からアップロードしてください。
 
 手動で入れる場合は、このリポジトリの `SKILL.md` と `references/` を、使うツールのスキル置き場に `jp-anti-ai-look/` フォルダごと置いてください。`references/` は `SKILL.md` と同じフォルダに置く必要があります。
 
@@ -32,6 +32,8 @@ Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp
 - 「この画面を点数で詳しく監査して」
 
 ## 更新履歴
+
+- v3.6：別エージェントでの検証結果を反映。W01のペット名を個別名から型（食べ物の名前が約半数、見た目・習性からの連想）で書く形に変更。説明型の名前は手順導入後9回中0回（参考値）だが、名詞1語の飛躍型が9回中7回と新しい初期値になり始めていることを明記。例と同じ名前は使わないこと、選定理由に判定軸の言葉をそのまま使わないことを追加
 
 - v3.5.2：名前の決め方を明記。定番名と説明型の両端を避け、判定は「由来を1行で言えるか」「説明文になっていないか」「対象を変えても成立しないか」の3つ。由来は記録に持ったまま名前を一段ずらす
 
