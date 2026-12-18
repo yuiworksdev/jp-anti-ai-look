@@ -1,4 +1,4 @@
-# jp-anti-ai-look v3.5
+# jp-anti-ai-look v3.5.1
 
 AIが作った日本語のアプリ・Webサイト・LP・管理画面の「AIっぽさ」を見つけて、意図のあるデザインに直すためのエージェントスキルです。
 
@@ -20,7 +20,7 @@ AIっぽさの正体は「誰も決めていない初期値」です。このス
 npx skills add yuiworksdev/jp-anti-ai-look
 ```
 
-Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp-anti-ai-look/releases) から `jp-anti-ai-look-v3.5.skill` をダウンロードし、設定のスキル追加からアップロードしてください。
+Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp-anti-ai-look/releases) から `jp-anti-ai-look-v3.5.1.skill` をダウンロードし、設定のスキル追加からアップロードしてください。
 
 手動で入れる場合は、このリポジトリの `SKILL.md` と `references/` を、使うツールのスキル置き場に `jp-anti-ai-look/` フォルダごと置いてください。`references/` は `SKILL.md` と同じフォルダに置く必要があります。
 
@@ -32,6 +32,8 @@ Claude（claude.ai）の場合は、[Releases](https://github.com/yuiworksdev/jp
 - 「この画面を点数で詳しく監査して」
 
 ## 更新履歴
+
+- v3.5.1：W01に「名前が由来の説明文になっていないか」を追加。スキル手順で決めた店名6件が6件中6件とも説明型（AとB、数字・時刻そのもの）に収束した実測が根拠。由来は持ったまま名前は一段ずらす
 
 - v3.5：対照チェックに「なし版と並べて見劣りしないか」を追加（定番は下限が高いので、外した先の完成度で負けたら不合格）。V25（定番の飾りを外しただけで置き換えがない）を追加しチェック項目51件に。用途の表に「店舗（飲食・美容）」を追加。由来は画面に全部出さないこと、本文14px以上・4.5:1以上の基準を明記
 
